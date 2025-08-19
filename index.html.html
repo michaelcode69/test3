@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Meme Onboarder - Solana Degen Hub</title>
+  <style>
+    body {
+      background: yellow;
+      margin: 0;
+      font-family: "Comic Sans MS", cursive, sans-serif;
+      overflow-x: hidden;
+    }
+    header {
+      text-align: center;
+      padding: 20px;
+      font-size: 2em;
+      font-weight: bold;
+      color: black;
+      text-shadow: 2px 2px white;
+    }
+    .project-card {
+      background: white;
+      border: 4px dashed black;
+      border-radius: 20px;
+      padding: 20px;
+      margin: 20px auto;
+      width: 80%;
+      text-align: center;
+      box-shadow: 8px 8px black;
+    }
+    .btn {
+      display: inline-block;
+      margin: 8px;
+      padding: 10px 15px;
+      background: black;
+      color: yellow;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn:hover {
+      background: purple;
+    }
+    .leaderboard {
+      width: 80%;
+      margin: 30px auto;
+      border-collapse: collapse;
+      background: white;
+      border: 3px solid black;
+    }
+    .leaderboard th, .leaderboard td {
+      border: 2px solid black;
+      padding: 10px;
+      text-align: center;
+    }
+    .first { background: gold; font-weight: bold; }
+    .second { background: silver; font-weight: bold; }
+    .third { background: #cd7f32; font-weight: bold; }
+    /* Floating memes */
+    .meme {
+      position: absolute;
+      width: 100px;
+      animation: float 15s infinite linear;
+      opacity: 0.8;
+      z-index: -1;
+    }
+    @keyframes float {
+      from { transform: translateY(100vh) rotate(0deg); }
+      to { transform: translateY(-120vh) rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <header>🚀 Meme Onboarder - Solana Degen Hub</header>
+
+  <!-- Project Listing -->
+  <section class="project-card" id="home">
+    <h2>🔥 Dobu (Demo Project)</h2>
+    <p>A cute meme coin on Solana. Onboard, shill, win rewards!</p>
+    <a href="#project" class="btn">View Project</a>
+  </section>
+
+  <!-- Project Page -->
+  <section class="project-card" id="project">
+    <h2>Dobu - Tasks</h2>
+    <p>Complete tasks & get your referral link 👇</p>
+    <div>
+      <a class="btn" href="https://t.me/solana" target="_blank">Join Telegram</a>
+      <a class="btn" href="https://x.com/solana" target="_blank">Follow on X</a>
+      <button class="btn" onclick="copyReferral()">Copy Referral Link</button>
+    </div>
+  </section>
+
+  <!-- Leaderboard -->
+  <section class="project-card" id="leaderboard">
+    <h2>🏆 Leaderboard</h2>
+    <table class="leaderboard">
+      <tr><th>Rank</th><th>User</th><th>Referrals</th></tr>
+      <tr class="first"><td>1 🥇</td><td>@wojakDegen</td><td>120</td></tr>
+      <tr class="second"><td>2 🥈</td><td>@dogeShiller</td><td>98</td></tr>
+      <tr class="third"><td>3 🥉</td><td>@pepeMogul</td><td>85</td></tr>
+      <tr><td>4</td><td>@normie420</td><td>60</td></tr>
+      <tr><td>5</td><td>@rektTrader</td><td>50</td></tr>
+      <tr><td>6</td><td>@serSolana</td><td>45</td></tr>
+      <tr><td>7</td><td>@alphaFrog</td><td>40</td></tr>
+      <tr><td>8</td><td>@gmgnOnly</td><td>35</td></tr>
+      <tr><td>9</td><td>@dustWhale</td><td>25</td></tr>
+      <tr><td>10</td><td>@airdropFarmer</td><td>20</td></tr>
+    </table>
+  </section>
+
+  <!-- Meme Cliparts -->
+  <img src="https://i.imgur.com/7yUvePI.png" class="meme" style="left:5%; animation-delay:0s;">
+  <img src="https://i.imgur.com/FpQF4RJ.png" class="meme" style="left:25%; animation-delay:3s;">
+  <img src="https://i.imgur.com/6xwVrjH.png" class="meme" style="left:50%; animation-delay:6s;">
+  <img src="https://i.imgur.com/JkTqX8S.png" class="meme" style="left:75%; animation-delay:9s;">
+  <img src="https://i.imgur.com/vb3smrD.png" class="meme" style="left:90%; animation-delay:12s;">
+
+  <script>
+    function copyReferral() {
+      const referral = "https://memeonboarder.fun/dobu?ref=12345";
+      navigator.clipboard.writeText(referral);
+      alert("Referral link copied: " + referral);
+    }
+  </script>
+</body>
+</html>
